@@ -1,0 +1,7 @@
+# B站视频URL列表示例
+# 每行一个URL，以#开头的行为注释
+
+# 示例视频链接（请替换为实际的B站视频链接）
+# https://www.bilibili.com/video/BV1xx411c7mu
+# https://www.bilibili.com/video/BV1yy411c7mw
+# https://www.bilibili.com/video/BV1zz411c7mx

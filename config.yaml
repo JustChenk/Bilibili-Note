@@ -1,0 +1,21 @@
+bilibili:
+  headers:
+    User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
+    Referer: "https://www.bilibili.com/"
+  timeout: 30
+
+summarizer:
+  api_type: "local"  # local, openai, azure
+  openai_api_key: ""
+  model: "gpt-3.5-turbo"
+  max_tokens: 1000
+  temperature: 0.3
+
+output:
+  format: "markdown"  # markdown, txt, json
+  output_dir: "output"
+  include_timestamp: true
+
+subtitle:
+  language: "zh-CN"
+  merge_threshold: 2.0  # 合并字幕的时间阈值（秒）
